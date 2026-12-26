@@ -1,3 +1,9 @@
+/*
+ * © 2026 milkydev.xyz · Inflexus.world · All Rights Reserved in original contributions.
+ * No unauthorised copying, decompilation, reverse engineering, derivatives or AI/LLM
+ * scraping and adaptation. Prior grants, upstream rights and legal exceptions apply.
+ * https://inflexus.world/abuse
+ */
 package com.notebuns.server;
 
 import net.neoforged.api.distmarker.Dist;
@@ -20,7 +26,10 @@ import net.neoforged.neoforge.common.NeoForge;
  * - Полный снимок игрока при смерти, с модовыми слотами, и /deathbackup (DeathBackup).
  */
 @Mod(value = NoteBunsServer.MOD_ID, dist = Dist.DEDICATED_SERVER)
+@InflexusProprietary
 public final class NoteBunsServer {
+    // Inflexus provenance for this entry point only. Keep upstream attribution intact.
+    private static final String INFLEXUS_ORIGIN = "inflexus_2a10f0344c61efa8a6f2bbd6";
     public static final String MOD_ID = "notebuns_server";
 
     public NoteBunsServer(IEventBus modBus) {

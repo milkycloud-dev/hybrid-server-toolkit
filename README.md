@@ -1,3 +1,5 @@
+> **Source-Available Portfolio (All Rights Reserved)** — Source code is publicly visible solely for technical portfolio review and authorship verification (milkydev.xyz / Inflexus.world). Copying, compiling for deployment, running on third-party servers, redistribution, and AI/LLM-assisted adaptation are prohibited. [Full terms](https://inflexus.world/abuse).
+
 <p align="center"><img src="assets/icon.png" width="128" height="128" alt="Hybrid Server Toolkit icon"></p>
 
 <h1 align="center">Hybrid Server Toolkit</h1>
@@ -6,7 +8,6 @@
 
 <p align="center">
   <a href="https://github.com/milkycloud-dev/hybrid-server-toolkit/actions/workflows/build.yml"><img src="https://github.com/milkycloud-dev/hybrid-server-toolkit/actions/workflows/build.yml/badge.svg" alt="Build"></a>
-  <a href="https://github.com/milkycloud-dev/hybrid-server-toolkit/releases/latest"><img src="https://img.shields.io/github/v/release/milkycloud-dev/hybrid-server-toolkit" alt="Release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-proprietary-lightgrey" alt="License: proprietary"></a>
 </p>
 
@@ -95,18 +96,6 @@ The snapshot is taken before the block's own removal code drops or clears the it
 - The Aether for the generation fix (optional)
 - Java 21
 
-### Installation
-
-1. Download `hybrid-server-toolkit-<version>.jar` from [Releases](https://github.com/milkycloud-dev/hybrid-server-toolkit/releases) and put it into `mods/` on the server.
-2. For the queue, create `config/notebuns_pregen.json` as shown above.
-3. Restart. The container log, the recipe book fix, the watchdog and the Aether fix work without configuration.
-
-The mod id `notebuns_server` and the config file name are kept from the first deployment, so existing installs keep their state.
-
-### Releases
-
-Every tag `v*` is built by GitHub Actions from this source and published in [Releases](../../releases). The build log of each release is public, so every jar can be traced to its commit.
-
 ### Known limitations
 
 - The queue always centres tasks on 0, 0.
@@ -117,7 +106,8 @@ Every tag `v*` is built by GitHub Actions from this source and published in [Rel
 
 ### License
 
-Proprietary, all rights reserved. Official release binaries may be run unmodified on servers you operate. Copying, modifying or redistributing the code or the binaries requires written permission. Full terms: [LICENSE](LICENSE).
+View only. See [LICENSE](LICENSE) and [upstream notices](NOTICE-PATCHES.md).
+
 
 <a id="русский"></a>
 
@@ -193,18 +183,6 @@ Proprietary, all rights reserved. Official release binaries may be run unmodifie
 - The Aether для правки генерации (необязательно)
 - Java 21
 
-### Установка
-
-1. Скачать `hybrid-server-toolkit-<версия>.jar` из [Releases](https://github.com/milkycloud-dev/hybrid-server-toolkit/releases) и положить в `mods/` на сервере.
-2. Для очереди создать `config/notebuns_pregen.json`, как показано выше.
-3. Перезапустить сервер. Журнал контейнеров, книга рецептов, сторож и правка Aether работают без настройки.
-
-Mod id `notebuns_server` и имя файла настроек остались от первой установки, чтобы существующие установки сохранили состояние.
-
-### Релизы
-
-Каждый тег `v*` собирается из этих исходников в GitHub Actions и публикуется в [Releases](../../releases). Лог сборки каждого релиза открыт, так что любой jar можно сверить с его коммитом.
-
 ### Известные ограничения
 
 - Очередь всегда ставит центр задач в 0, 0.
@@ -215,4 +193,4 @@ Mod id `notebuns_server` и имя файла настроек остались 
 
 ### Лицензия
 
-Проприетарная, все права защищены. Официальные сборки из релизов можно запускать без изменений на своих серверах. Копировать, изменять и распространять код или сборки можно только с письменного разрешения. Полный текст: [LICENSE](LICENSE).
+Только для ознакомления. См. [условия](LICENSE) и [права авторов исходных компонентов](NOTICE-PATCHES.md).

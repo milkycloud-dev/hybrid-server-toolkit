@@ -33,3 +33,15 @@ tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
     options.release = 21
 }
+
+tasks.named('jar', Jar) {
+    manifest {
+        attributes(
+            'Implementation-Title': 'hybrid-server-toolkit',
+            'Implementation-Vendor': 'milkydev.xyz',
+            'License': 'Proprietary - https://inflexus.world/abuse',
+            'Inflexus-Scope': 'Original contributions only. See META-INF/NOTICE.txt',
+            'Inflexus-Policy': 'https://inflexus.world/api/v1/compat/2a10f0344c61efa8a6f2bbd6.json'
+        )
+    }
+}
